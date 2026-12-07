@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Falcon Cognition helps small businesses and nonprofits choose tools, improve workflows, and build what they need.">
+  <title>Falcon Cognition</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #051b2a;
+      --text: #334b5c;
+      --rule: #d5dfe5;
+      --gutter: clamp(1.25rem, 5vw, 3rem);
+      font-family: system-ui, sans-serif;
+      color: var(--navy);
+      background: #fff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      border-block-start: 0.25rem solid var(--navy);
+    }
+
+    main, .contact {
+      width: min(100% - 2 * var(--gutter), 55rem);
+      margin-inline: auto;
+    }
+
+    .intro {
+      padding-block: clamp(1.75rem, 5vw, 3.5rem) clamp(2.25rem, 5vw, 3.5rem);
+      text-align: center;
+    }
+
+    .logo {
+      display: block;
+      width: clamp(10rem, 23vw, 13rem);
+      height: auto;
+      margin: 0 auto 1.25rem;
+    }
+
+    h1, h2, p {
+      margin: 0;
+    }
+
+    h1 {
+      max-width: 24ch;
+      margin-inline: auto;
+      font-size: clamp(2rem, 5.2vw, 3.5rem);
+      font-weight: 650;
+      letter-spacing: -0.045em;
+      line-height: 1.12;
+      text-wrap: balance;
+    }
+
+    p {
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .intro p {
+      max-width: 50ch;
+      margin: 1rem auto 0;
+      font-size: clamp(1.0625rem, 2vw, 1.1875rem);
+      text-wrap: balance;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .services li {
+      padding: clamp(1.25rem, 3vw, 1.625rem);
+      border: 1px solid var(--rule);
+      border-radius: 0.375rem;
+    }
+
+    .about {
+      max-width: 65ch;
+      margin-block-start: clamp(2rem, 5vw, 3rem);
+    }
+
+    h2 {
+      margin-block-end: 0.6rem;
+      font-size: 1.125rem;
+      font-weight: 650;
+      line-height: 1.35;
+    }
+
+    .contact {
+      margin-block-start: clamp(2rem, 5vw, 3rem);
+      padding-block: 1.25rem 2rem;
+      border-block-start: 1px solid var(--rule);
+      line-height: 1.65;
+      text-align: center;
+    }
+
+    .contact a {
+      color: var(--navy);
+      overflow-wrap: anywhere;
+      text-underline-offset: 0.2em;
+    }
+
+    .copyright {
+      margin-block-start: 0.25rem;
+      font-size: 0.875rem;
+    }
+
+    @media (max-width: 39rem) {
+      .services {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <img class="logo" src="assets/logo.png" alt="Falcon Cognition" width="1189" height="1189">
+      <h1>Effective AI and intelligent systems for small businesses and nonprofits</h1>
+      <p>We draw on evidence-based design patterns and study how your team works to choose and build tools in order to make organizations more efficient and capable.</p>
+    </header>
+
+    <ul class="services" role="list" aria-label="Services">
+      <li>
+        <h2>Technology research and tool selection</h2>
+        <p>Compare tools, including AI, against the job they need to do, total cost, and what your team can maintain.</p>
+      </li>
+      <li>
+        <h2>Workflow and system design</h2>
+        <p>Map the work, identify bottlenecks and handoffs, and simplify the process before choosing what to build.</p>
+      </li>
+      <li>
+        <h2>Custom tools and automation</h2>
+        <p>Build small tools for specific gaps. Automate repeatable steps and keep people in charge of decisions that need judgment.</p>
+      </li>
+      <li>
+        <h2>Analytics and evaluation</h2>
+        <p>Set a baseline, then track measures such as turnaround time, errors, or staff effort to see what improves.</p>
+      </li>
+    </ul>
+
+    <section class="about" aria-labelledby="team-heading">
+      <h2 id="team-heading">Our team</h2>
+      <p>Our team brings expertise in technical leadership, AI, software development, and data analysis.</p>
+    </section>
+
+    <section class="about" aria-labelledby="approach-heading">
+      <h2 id="approach-heading">How we work</h2>
+      <p>We work closely with small businesses and nonprofits to understand how their teams operate. We define the problem, compare options, and pilot the smallest useful change. We expand it when the results support it.</p>
+    </section>
+  </main>
+
+  <footer class="contact">
+    <!-- If the contact address changes, update the link text and href together. -->
+    <a href="mailto:contactus@falconcognition.com">contactus@falconcognition.com</a>
+    <p class="copyright">© <span id="copyright-year">2026</span> Falcon Cognition</p>
+  </footer>
+  <script>
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
